@@ -442,6 +442,22 @@ export namespace Content {
      */
     banner?: string;
     /**
+     * Whether the content is entirely or partially the result of automation, such as with chatbots or newsfeeds.
+     *
+     * See also [NIP-24](https://github.com/nostr-protocol/nips/blob/master/24.md#kind-0).
+     */
+    bot?: boolean;
+    /**
+     * The author's birth date. Each field may be omitted.
+     *
+     * See also [NIP-24](https://github.com/nostr-protocol/nips/blob/master/24.md#kind-0).
+     */
+    birthday?: {
+      year?: number;
+      month?: number;
+      day?: number;
+    };
+    /**
      * An web URL related in any way to the event author.
      *
      * See also [NIP-24](https://github.com/nostr-protocol/nips/blob/master/24.md#kind-0).
